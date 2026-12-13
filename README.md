@@ -1,0 +1,2 @@
+# A-Study-of-Hospital-Marketing-Activities-on-Patients-Awareness-Brand-Trust-Patient-Satisfaction-
+The study examines hospital marketing activities at Sevasadan Hospital, Miraj, based on responses from 500 patients. The study analyses patient awareness, brand trust, service experience and recommendation intention through tables, percentages and graphs. Special focus is given to sources of hospital awareness, doctor-led branding, service quality.
